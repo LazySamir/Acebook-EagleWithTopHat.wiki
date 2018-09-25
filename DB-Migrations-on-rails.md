@@ -1,4 +1,5 @@
-*WE DO NOT UPDATE SCHEMA* we update migrations, which updates the schema. When you run db:migrate, this iterates over each migration file, and updates the schema inline with the most recent one.
+#### *WE DO NOT UPDATE SCHEMA* 
+we update migrations, which updates the schema. When you run db:migrate, this iterates over each migration file, and updates the schema inline with the most recent one.
 
 `$ rails generate migration create_post` creates a 'posts' table.
 
@@ -6,6 +7,7 @@
 
 `$ rake db:drop db:create db:migrate` is one command to drop old table, create new table, and use migrations to update schema.
 
+- The create keyword in the rails migration command informs rails that the migration should create a table. This also enables the use of ':references' to create foreign keys.
 
 Learning Process:
 - Initially attempt to create tables by updating schema.rb then running db:create and db:migrate.
