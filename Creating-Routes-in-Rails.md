@@ -1,3 +1,8 @@
+UNDER CONSTRUCTION
+
+***
+
+
 This will cover creating of controllers, routes, models and views. 
 
 Using 'User' as an example. 
