@@ -19,6 +19,13 @@ As well as creating the User controller, it will also create all relevant files:
 * spec/helpers/user_helper_spec.rb
 * Stylesheets and JS files
 
+In the terminal: 
+`rails generate controller Users index`
+
+This will make the additional changes:
+* create a user/index route in routes.rb
+* create a view erb file to user/views
+
 ## How do I create a model? 
 
 In the terminal:
