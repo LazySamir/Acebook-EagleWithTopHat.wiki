@@ -1,3 +1,5 @@
+Aim: return JSON files from e.g. /posts with JSON info for existing posts
+
 Application modifications.  
 
 Link: https://guides.rubyonrails.org/api_app.html
